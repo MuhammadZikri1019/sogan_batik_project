@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Mali:wght@700&family=Montserrat:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-marun: #7a2f3c;
+  --color-marun-tua: #4a1b24;
+  --color-gelap: #212121;
+  --color-krem: #faf6f1;
+  --font-sans: Montserrat, sans-serif;
+  --font-tulis: Mali, cursive;
+}
+
+.motif {
+  background-image: radial-gradient(rgb(255 255 255 / .12) 2px, transparent 2px), linear-gradient(135deg, var(--color-marun), var(--color-marun-tua));
+  background-size: 22px 22px, 100% 100%;
+}
+@keyframes muncul { from { opacity: 0; transform: translateY(14px); } }
+.muncul { animation: muncul .5s ease both; }
